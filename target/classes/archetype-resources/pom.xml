@@ -13,5 +13,6 @@
     <version>${version}</version>
 
     <name>${artifactId}</name>
+    <description>A java project.</description>
     <url>http://www.example.com</url>
 </project>
