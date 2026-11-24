@@ -10,7 +10,7 @@
 
     <artifactId>${artifactId}</artifactId>
     <version>${version}</version>
-
     <name>${artifactId}</name>
+    <description>Quickstarted a project.</description>
     <url>http://www.example.com</url>
 </project>
