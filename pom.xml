@@ -3,13 +3,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>indie.dev.avishek</groupId>
-    <artifactId>java-quickstart-archetype</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <artifactId>quickstart-java-archetype</artifactId>
+    <version>1.0.1</version>
     <packaging>maven-archetype</packaging>
 
-    <name>java-quickstart-archetype</name>
+    <name>quickstart-java-archetype</name>
     <description>My archetype to quickstart a Java project.</description>
-    <url>https://codeberg.org/avishek3/java-quickstart-archetype.git</url>
+    <url>https://codeberg.org/avishek3/quickstart-java-archetype.git</url>
 
     <licenses>
         <license>
